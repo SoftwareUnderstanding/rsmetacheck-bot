@@ -13,6 +13,9 @@ build/
 outputs/*
 somef_outputs/*
 
+# local dry-run configs
+dryrun-config.json
+
 # docs
 docs/_build/
 site/
